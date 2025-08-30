@@ -1,0 +1,6 @@
+# ignore build output
+target/
+build/
+start.properties
+.vscode/
+.DS_Store
